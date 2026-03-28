@@ -36,10 +36,10 @@ const Page = () => {
 
   return (
     <div className='w-full'>
-      <div className='max-w-[800px] mx-auto h-[calc(100vh-70px)] flex-col flex justify-center'>
+      <div className='max-w-[800px] mx-auto  p-4 md:p-0 flex-col flex justify-center'>
         
         <Image 
-          className='mb-20' 
+          className='mb-20 mt-10 md:mt-0' 
           src={'/vichento_logo_black.png'} 
           alt="Vichento Logo" 
           width={150} 
@@ -55,7 +55,7 @@ const Page = () => {
           built for deeper ideas and meaningful content.
         </p>
 
-        <form onSubmit={handleSubmit} className='flex gap-4 mt-16 mb-4'>
+        <form onSubmit={handleSubmit} className='flex flex-col md:flex-row gap-8 md:gap-4 mt-16 mb-4'>
           
           <input 
             onChange={(e) => setEmail(e.target.value)} 
